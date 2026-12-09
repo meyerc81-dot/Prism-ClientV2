@@ -1,0 +1,9 @@
+{
+  "required": false,
+  "package": "dev.prism.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SkyMixin"],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
